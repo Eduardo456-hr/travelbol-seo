@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/destino",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/promociones",
+      "destination": "/index.html"
+    }
+  ]
+}
